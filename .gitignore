@@ -25,6 +25,14 @@ scripts/*
 !scripts/master_cosplay_audio.py
 !scripts/build_cosplay_nexivo_short.py
 !scripts/qc_cosplay_short.sh
+!scripts/generate_nightlife_vo.py
+!scripts/align_nightlife_vo.py
+!scripts/download_nightlife_clips.py
+!scripts/inspect_nightlife_candidates.py
+!scripts/calibrate_nightlife_shots.py
+!scripts/master_nightlife_audio.py
+!scripts/build_nightlife_jp_kurose_short.py
+!scripts/qc_nightlife_short.sh
 
 # 3. Required Fonts, Self-Contained SFX Library & Compact BGM
 !assets/
@@ -50,6 +58,8 @@ research/kurose_top20/*
 output/*
 !output/ELEVENLABS_SCRIPT_AGELESS_JP.md
 !output/YOUTUBE_METADATA_AGELESS_JP.md
+!output/ELEVENLABS_SCRIPT_NIGHTLIFE_JP.md
+!output/YOUTUBE_METADATA_NIGHTLIFE_JP.md
 
 # Always ignore OS metadata inside allowlisted folders
 **/.DS_Store

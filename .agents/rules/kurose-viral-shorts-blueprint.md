@@ -36,17 +36,35 @@ Apply these scripting, real-footage sourcing, curiosity thumbnail, motion-tile t
 
 ---
 
-## 3. 100% Real-Camera Footage Screening, Framing & Pacing
+## 3. 100% Real-Camera Screening, Female Casting Aesthetics, `W/X` Ratio & Pacing
 
 - **Strict Real-Camera Screening (Zero AI, Zero CG/Game TVCM)**:
-  - Build and inspect (`read_file`) a `9:16` candidate contact sheet before editing. Select **100% real cinema/handheld camera footage** exhibiting natural skin texture, real wind in hair, natural sunlight/curtain shadows, and authentic Tokyo street/kitchen/bath environments (e.g., 4K photobook making-of shoots, street vlogs, documentary B-roll).
+  - Build and inspect (`read_file`) a `9:16` candidate contact sheet before editing. Select **100% real cinema/handheld/smartphone camera footage** exhibiting natural skin texture, real wind in hair, natural daylight or crisp indoor lighting, and authentic Tokyo street/train/shrine/apartment settings.
   - Exclude AI-generated clips, heavily airbrushed mobile-game commercials, and static images (`freezedetect` >= `0.45s` must report `0` frozen segments).
-  - **Opening Hook Allure (`Shot 01` + `Shot N`)**: Anchor `Shot 01` (`0.00s–2.75s`) on a genuinely alluring, expressive real-camera shot of a Japanese woman making direct eye contact by natural light, cropping top/center (`e.g., crop=iw*0.46:ih*0.82:iw*0.27:ih*0.02`) so any bottom-corner source magazine text is `100%` off-frame. Ensure the source take runs continuously for `>= 3.8s` without internal cuts or dissolves so `Shot N` (`offset = t0 - 0.67s`) splices seamlessly into `Shot 01` (`offset = t0`).
+- **Female Appearance & Casting Standard (Distilled from `73` `W` Shots across `5` Reference Shorts)**:
+  - **Core Facial, Hair & Makeup Profile (`Shot 01` Hook + Solo/Duo `W` Anchors)**:
+    - **Visual Age**: **`18 – 26` years old** (youthful East Asian / Japanese idol look, even when illustrating "single mothers", "office workers", or "adult life").
+    - **Face & Skin (*Kogao* / J-Idol / Douyin Aesthetic)**: Small soft V-line / oval face (*kogao*), large expressive double-eyelid eyes (dark circle lenses + pronounced *namidabukuro / aegyo-sal* eye-smile), bright porcelain / rosy clear skin, and glossy coral/pink lip tint with soft *Igari* blush.
+    - **Hair**: **`>= 80%` framed with bangs** (*see-through bangs*, *wispy bangs*, or *hime* cheek-framing locks) in natural dark black, espresso, or chestnut brown (or sleek floral *kanzashi* updos exposing the nape *unaji* for kimono shots).
+  - **3-Tier Role Casting, Physique & SFW High-Allure Wardrobe**:
+    1. **Tier 1 — Hook & Loop Idol Anchors (`Shot 01`, `Shot N`, + Mid/Late Retention Peaks)**: Cast slim-petite or slim-curvy hourglass creators in **form-fitting yet YouTube-SFW silhouettes** — ribbed bodycon knit dresses (`tYpC75V_D8c S01`), sleeveless zip/crop tops showing toned shoulders or midriff (`G_p8cW6e8NA S01`, `tw2nZQeUd7w S01`), tailored white-shirt office suits (`S06`/`S14`), or cute themed outfits (police cosplay w/ Pokémon plushies, fitted apron dress) — **paired with direct lens eye contact** and kinetic motion (TikTok bounce, hair touch, playful gesture). Keep `100%` SFW (zero bikinis/lingerie) while cropping top/center (`55%–75%` frame height, face/torso cleanly above `y = 1155` captions) and ensuring `Shot 01` has `>= 3.8s` continuous take for the `Shot N -> Shot 01` loop splice.
+    2. **Tier 2 — Cultural, Family & Lifestyle Elegance (`Kimono / Shrine / Cafe / Young Mom` Shots)**: Cast photogenic `20–28` y/o women in high-contrast floral *furisode*/*yukata*, coordinated twin outfits (*kawaii* duo symmetry in `9:16`), or bright everyday/family vlogs (smiling bakery apron, young mom holding baby or dancing at torii gates).
+    3. **Tier 3 — Documentary Street / Commuter Proof (`Crowd` Shots)**: Use candid public crowd clips (masked train commuters, rainy crosswalk pedestrians) **strictly as mid-video factual proof** when required by civic topics — **always anchor `Shot 01` and lead-in cuts with Tier-1/Tier-2 idol/model clips** rather than ordinary crowd footage.
 - **Framing Modes & Clean Watermark-Free Canvas**:
   - **Zero Watermarks**: Keep the entire video `100%` free of `@kurose` or third-party channel watermarks unless explicitly requested.
   - **`tall_card` vs. `custom_crop`**: For wide `16:9` documentary proof clips, either center a `1080x964` foreground card (`y = 390..1354`) over a `sigma=35` Gaussian-blurred, darkened (`brightness=-0.08`) `1080x1920` duplicate background (`tall_card`), or apply a targeted `custom_crop` to fill `1080x1920`. Mask distracting burned-in source subtitles inside `tall_card` clips using a feathered (`radius=20`) Gaussian blur band (`blur_bar`).
-- **Shot Pacing (`26–30` Shots, `~2.0s` ASL)**:
-  - Interleave **parasocial beauty anchors** (`Shot 01, 02, 12, 19, 27, 28`) with **literal physical proof B-roll** (`UV visors, 35°C parasols, soda vs. green tea pour, miso ladle, sticky natto, Tokyo Station commuters, hinoki bath steam`), accelerating to **`0.9s–1.2s` cuts** during 3-item lists and the 5-shot climax montage (`50.8s–57.1s`).
+- **Female-Presence (`W`) vs. Object/Context (`X`) Allocation & Interleaving (`65.8% W` Empirical Baseline — `73W / 111` Shots across `15.60M` Views & `283.3K` Likes)**:
+  - **100% `W` Bookend Rule**: Open `Shot 01` (hook) **and** close `Shot N` (loop bridge) on a female-present clip (`W`) in `100%` of Shorts (`5/5` reference corpus).
+  - **Topic-Tiered `W` Ratio Targets (`W / Total Shots`)**:
+    1. **Female-Centric / Apparel / Demographic Topics** (*e.g., kimono marriage signals `miN3nBT4RKA` `18W/19 = 94.7%`, single mothers `tw2nZQeUd7w` `18W/18 = 100.0%`, `2.40%–2.79%` LVR*): **`90% – 100% W`** (`0–1` `X` shot maximum, reserved for an isolated object close-up like a headless kimono mannequin).
+    2. **Mixed Social / Lifestyle / Gendered Public Rules** (*e.g., adult life facts `_H5tH9T7dvo` `13W/23 = 56.5%`, women-only trains `tYpC75V_D8c` `16W/28 = 57.1%`*): **`55% – 65% W`**.
+    3. **Civic / Infrastructure / Legal-Object Listicles** (*e.g., convenience-store & postbox laws `G_p8cW6e8NA` `8W/23 = 34.8%`*): **`35% – 50% W` floor** (at least **`>= 8` `W` shots** in a `23–28`-shot edit, pairing abstract laws/objects with female street/commuter/reaction clips).
+  - **3 `W/X` Interleaving Cadences & Contiguous-`X` Ceiling (`<= 6X` Max)**:
+    - **Cadence A — Continuous `W` Stream (`90%–100% W`)**: Run `18W` uninterrupted (`tw2nZQeUd7w`) or `10W -> 1X -> 8W` (`miN3nBT4RKA`).
+    - **Cadence B — Alternating Hook -> Bounded Mid `X` Cluster -> Climax `W` Run (`55%–65% W`)**: Alternate tightly in Act I (`W -> X -> W -> X` or `2W -> 3X -> 2W -> X -> W`), group pure signage/architecture/housing proof into **one bounded `4X–6X` mid-video cluster**, then sustain a **`7W–8W` consecutive female/human run** across the final third into the loop seam (`tYpC75V_D8c`, `_H5tH9T7dvo`) to maximize late-video Likes and replay completion.
+    - **Cadence C — `W`-Bookended Rhythmic Punctuation (`35%–50% W`)**: Clamp `Shot 01 = W` and `Shot N = W`, cap any architectural/object setup cluster at **`<= 6X` consecutive shots** (`<= 4X` preferred), and interleave mid-video transitions at a `1-1` pulse (`W -> X -> 2W -> X -> W -> X -> W`, `G_p8cW6e8NA`).
+- **Shot Pacing (`18–30` Shots, `~2.0s` ASL)**:
+  - Balance `W` shots (direct-gaze hooks, kimono/street lifestyle, commuter/workplace moments) with literal physical proof `X` B-roll (signage, architecture, food/craft close-ups), accelerating to **`0.9s–1.2s` cuts** during 3-item lists and the 5-shot climax montage (`50.8s–57.1s`).
 
 ---
 
@@ -110,7 +128,7 @@ Hard jump-cuts between unrelated source videos feel abrupt. Apply a `60fps` **Mo
    - **Stage 2 (`ShotClipReader` -> Pillow -> `ffmpeg` Pipe)**: Stream `rawvideo rgb24` frames per active shot, apply zoom/blur-bars, synthesize inter-shot Motion-Tile transitions, composite HUD + captions (`f0000–f0005` thumbnail banner), and pipe directly into `libx264` (`-crf 17 -pix_fmt yuv420p -movflags +faststart`) + `aac 192k`.
 3. **Mandatory 5-Artifact Post-Render Verification (Inspect All Images via `read_file`)**:
    - `*_Thumb.jpg` & extracted MP4 `Frame 0`: Verify `This Woman Is / Over 45?! 💀` legibility, native color emoji, Red Arrow placement, and `100%` real-camera appeal.
-   - `*_Contact_Sheet.jpg` (all shots): Confirm `0` `@kurose` watermarks, `0` AI/game-TVCM frames, and clean crop borders.
+   - `*_Contact_Sheet.jpg` (all shots): Confirm `0` `@kurose` watermarks, `0` AI/game-TVCM frames, clean crop borders, **Tier-1 J-Idol/Douyin visual standard on `Shot 01` & `Shot N` (`18–26` y/o *kogao* face, porcelain skin, SFW form-fitting/sleeveless allure, direct eye contact)**, **topic-tier `W%` quota met** (`90%–100%` female-centric, `55%–65%` mixed social, `>= 35%` civic floor), and **max consecutive `X` run `<= 6` shots**.
    - `*_Arrow_Tracking_Audit.jpg` (`4` progress columns `p = 0.16, 0.42, 0.66, 0.86` per tracked shot): Confirm every arrow tracks its moving target with `0` facial occlusion.
    - `*_Transitions_Audit.jpg` (`10`-frame strips across `spin_swirl`, `whip_horiz`, `push_vert`, `zoom_punch`): Confirm seamless `3x3` mirror-tile motion blur with `0` black edges.
    - `QC_REPORT_*.txt` (`ffprobe` + `blackdetect` + `freezedetect` + `ebur128` + Mid/Side `astats`): Verify `1080x1920 @ 60/1 fps`, `< 60.0s`, `0` black gaps, `0` frozen frames, `-14.5 to -16.5 LUFS`, `LRA 1.5–2.3 LU`, `TP <= -0.1 dBFS`, and `+17.0 to +20.5 dB` Mid/Side separation.
