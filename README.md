@@ -12,7 +12,7 @@ End-to-end Python + FFmpeg + Whisper production studio for high-retention Japane
 - `/usr/bin/python3` with `Pillow` (`PIL`)
 - `/opt/homebrew/bin/ffmpeg` & `ffprobe`
 - `/opt/homebrew/bin/whisper-cli` (`ggml-large-v3-turbo.bin`)
-- `yt-dlp` (for candidate B-roll downloads)
+- `/opt/homebrew/bin/uv tool run --from "yt-dlp[default]" yt-dlp` (TikTok-first `9:16` creator/B-roll downloads + YouTube fallback)
 
 ## End-to-End `60fps` Production Workflow
 ```bash

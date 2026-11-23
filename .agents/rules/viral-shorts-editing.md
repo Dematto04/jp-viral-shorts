@@ -39,7 +39,8 @@ Apply these frame-accurate (`30.000 fps`), audio-harmonic, captioning, transitio
 
 ## 3. `30fps` Shot-by-Shot Pacing, Cadence & Visual Sourcing Rules
 
-- **100% Real-Motion `30fps` Video Clips (Zero Static Images)**:
+- **100% Real-Motion `30fps` Video Clips & TikTok-First `9:16` Sourcing (Zero Static Images)**:
+  - Prioritize native vertical `9:16` (`1080x1920`) real-camera clips from TikTok via `/opt/homebrew/bin/uv tool run --from "yt-dlp[default]" yt-dlp` (clean of watermarks/center text, with `5`-option first-frame hook previews when requested) before falling back to `4K` YouTube documentary clips.
   - Never use still photos with synthetic Ken Burns zoom/pan. Every shot must exhibit genuine internal optical flow (`avg_MAE >= 2.5` on `180x320` luma/RGB diff) and smooth `30fps` temporal cadence (`<= 2` duplicate frames per shot; reject choppy `<24fps` rips).
 - **11-Shot Pacing Blueprint (`777 Frames`, `ASL = 70.6 Frames / 2.355s`)**:
 
