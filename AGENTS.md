@@ -1,5 +1,7 @@
 # Workspace Agent Rules — Viral Japanese Cultural Shorts Blueprints
 
+For any "make the video from this VO" request, follow the session workflow in [claude-session-workflow.md](.agents/rules/claude-session-workflow.md) (user checkpoints, hook gate, sourcing hygiene, build order), then:
+
 Select and follow the appropriate production blueprint in `.agents/rules/` based on target runtime and format (each file stays strictly under the `24,000`-byte per-file rule cap):
 
 1. **24s–28s `30fps` High-Loop Etiquette / Taboo / Folklore Short (`~80 words`, `185 WPM`, 11 shots, 4-Act Loop)**:
